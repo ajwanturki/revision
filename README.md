@@ -76,12 +76,20 @@ Figures are available in the portfolio case study linked above.
 
 ## Project Gallery
 
-### Athar Class Distribution
+### Dataset class distribution
 
-![Athar Class Distribution](assets/athar-class-distribution.png)
+![Dataset class distribution](assets/athar-class-distribution.png)
 
-### Athar Confusion Matrix
+Clothes is the most represented category, indicating class imbalance.
 
-![Athar Confusion Matrix](assets/athar-confusion-matrix.png)
+### CNN confusion matrix
+
+![CNN confusion matrix](assets/athar-confusion-matrix.png)
+
+Diagonal counts represent correct predictions; off-diagonal counts show classification errors.
 
 <!-- PROJECT-GALLERY-END -->
+
+
+<!-- PORTFOLIO-LINK -->
+[Read the full case study](https://ajwanturki.github.io/projects/garbage-classification.html)
