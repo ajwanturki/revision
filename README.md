@@ -71,3 +71,17 @@ Figures are available in the portfolio case study linked above.
 - **Dataset class distribution:** Clothes is the most represented category, indicating class imbalance.
 
 - **CNN confusion matrix:** Diagonal counts represent correct predictions; off-diagonal counts show classification errors.
+
+<!-- PROJECT-GALLERY-START -->
+
+## Project Gallery
+
+### Athar Class Distribution
+
+![Athar Class Distribution](assets/athar-class-distribution.png)
+
+### Athar Confusion Matrix
+
+![Athar Confusion Matrix](assets/athar-confusion-matrix.png)
+
+<!-- PROJECT-GALLERY-END -->
